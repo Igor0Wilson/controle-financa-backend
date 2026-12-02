@@ -1,6 +1,6 @@
 # Painel Monet — Aplicativo Mobile (React Native + WebView)
 
-Aplicativo mobile nativo para **Android** e **iPhone (iOS)** construído com **React Native (Expo)** e `react-native-webview`, integrado ao **Frontend na Vercel** (`https://painel-monet-front.vercel.app`), **Backend na Vercel** (`https://painel-monet-uei6.vercel.app`) e **Firebase (Cloud Firestore + Authentication)**.
+Aplicativo mobile nativo para **Android** e **iPhone (iOS)** construído com **React Native (Expo)** e `react-native-webview`, integrado ao **Frontend** (`https://financas.wssprime.com.br/login`), **Backend na Vercel** (`https://painel-monet-uei6.vercel.app`) e **Firebase (Cloud Firestore + Authentication)**.
 
 ## 1. Testar imediatamente no iPhone ou Android (Expo Go)
 
@@ -32,8 +32,8 @@ eas build --platform ios --profile production
 
 *(Para gerar `.ipa` instalável em iPhones físicos fora da App Store ou publicar na App Store, a Apple exige uma conta Apple Developer ativa).*
 
-## 4. Instalação instantânea sem loja (PWA direto da Vercel — iPhone e Android)
+## 4. Instalação instantânea sem loja (PWA direto — iPhone e Android)
 
-O frontend em `https://painel-monet-front.vercel.app` também possui **PWA completo com Service Worker e Safe Area iOS**:
-- **No iPhone (Safari):** abra `https://painel-monet-front.vercel.app` → toque em **Compartilhar** → **Adicionar à Tela de Início**.
-- **No Android (Chrome):** abra `https://painel-monet-front.vercel.app` → toque no menu `⋮` → **Instalar aplicativo**.
+O frontend em `https://financas.wssprime.com.br/login` também possui **PWA completo com Service Worker e Safe Area iOS**:
+- **No iPhone (Safari):** abra `https://financas.wssprime.com.br/login` → toque em **Compartilhar** → **Adicionar à Tela de Início**.
+- **No Android (Chrome):** abra `https://financas.wssprime.com.br/login` → toque no menu `⋮` → **Instalar aplicativo**.

@@ -22,7 +22,7 @@ import { useAppLockLifecycle } from './src/useAppLockLifecycle';
 
 const WEBAPP_URL =
   process.env.EXPO_PUBLIC_WEBAPP_URL?.trim() ||
-  'https://painel-monet-front.vercel.app';
+  'https://financas.wssprime.com.br/login';
 
 const MOBILE_USER_AGENT =
   Platform.OS === 'ios'
